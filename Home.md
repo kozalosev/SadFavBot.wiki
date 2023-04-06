@@ -1,4 +1,4 @@
-@SadFavBot documentation
+[@SadFavBot](https://t.me/SadFavBot) documentation
 ========================
 
 Contents:
