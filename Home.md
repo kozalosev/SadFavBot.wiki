@@ -1,1 +1,12 @@
-Welcome to the SadFavBot wiki!
+@SadFavBot documentation
+========================
+
+Contents:
+* [Glossary](../Glossary)
+
+
+Документация на @SadFavBot
+==========================
+
+Содержание:
+* [Глоссарий](../Глоссарий)
