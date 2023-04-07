@@ -39,9 +39,9 @@ To create or delete the package use the same `/package` command. The maximum len
 
 Link
 ----
-An alias that is linked to another alias. That is, you're able to make a connection between a new phrase and some already existing one. This is an especial useful ability when you have several, let's say tens of, objects saved under the same name, and you want to associate a shortcut or completely different name with them.
+An alias that is linked to another alias. That is, you're able to make a connection between a new phrase and some already existing fav. This is an especial useful ability when you have several, let's say tens of, objects saved under the same name, and you want to associate a shortcut or completely different name with them.
 
-To create a link, use the `/link` command. You can pass all necessary information in one command, if you want to: `/link shut up -> money`, where _money_ is the already existing alias, and `shut up` is the new one. 
+To create a link, use the `/link` command. You can pass all necessary information in one command, if you want to: `/link shut up -> money`, where _money_ is the already existing alias for some fav, and `shut up` is the new one. 
 
 
 [forbidden-symbols]: https://github.com/kozalosev/SadFavBot/blob/80f071e02896eb1b18123d5499add821da83cafe/handlers/save.go#L29
