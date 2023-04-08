@@ -12,4 +12,4 @@ _Hint: the command may be used in a short way as `/lang en`._
 
 ### Search mode
 
-By default the exact match search mode is used, but it can be changed to the substring search mode via the `/mode` command to search by partially input alias names. However, the alternative mode may produce a lot more results if you have a huge set of favs and enter a short query.
+By default the exact match search mode is used for inline queries, but it can be changed to the substring search mode via the `/mode` command to search by partially input alias names. However, the alternative mode may produce a lot more results if you have a huge set of favs and enter a short query.
