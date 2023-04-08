@@ -4,7 +4,7 @@ There are some options available for the user to change.
 
 ### Language
 
-The language can be change via the `/language` command. By default the language selected at the start is used, or a system language if this step was skipped for some reason. The following languages are currently available:
+The language can be changed via the `/language` command. By default the language selected at the start is used, or a system language if this step was skipped for some reason. The following languages are currently available:
 * English
 * Russian
 
