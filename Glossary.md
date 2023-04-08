@@ -17,6 +17,7 @@ Fav is a favorite, i.e. an object or objects associated with some alias. The obj
 * music
 * video
 * video messages (notes)
+* documents
 * and even plain text (up to 4096 characters long)
 
 In fact, the bot is a <abbr title="key-value">KV</abbr> storage. To create a fav, use the `/save` command, or `/delete` one for deletion. To print a list of all saved favs, use the `/list` command (or `/list favs` or even `/list f` for short).
