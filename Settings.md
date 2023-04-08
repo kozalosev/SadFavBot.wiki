@@ -1,0 +1,15 @@
+Settings
+========
+There are some options available for the user to change.
+
+### Language
+
+The language can be change via the `/language` command. By default the language selected at the start is used, or a system language if this step was skipped for some reason. The following languages are currently available:
+* English
+* Russian
+
+_Hint: the command may be used in a short way as `/lang en`._
+
+### Search mode
+
+By default the exact match search mode is used, but it can be changed to the substring search mode via the `/mode` command to search by partially input alias names. However, the alternative mode may produce a lot more results if you have a huge set of favs and enter a short query.
