@@ -6,7 +6,7 @@ Contents:
 * [[Settings]]
 
 
-Документация на @SadFavBot
+Документация на [@SadFavBot](https://t.me/SadFavBot)
 ==========================
 
 Содержание:
