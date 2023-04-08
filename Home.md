@@ -3,6 +3,7 @@
 
 Contents:
 * [[Glossary]]
+* [[Settings]]
 
 
 Документация на @SadFavBot
@@ -10,3 +11,4 @@ Contents:
 
 Содержание:
 * [[Глоссарий]]
+* [[Настройки]]
