@@ -4,6 +4,9 @@
 Contents:
 * [[Glossary]]
 * [[Settings]]
+* [[Architecture]]
+* [[External components]]
+* [[Database model]]
 
 
 Документация на [@SadFavBot](https://t.me/SadFavBot)
@@ -12,3 +15,6 @@ Contents:
 Содержание:
 * [[Глоссарий]]
 * [[Настройки]]
+* [[Архитектура]]
+* [[Внешние компоненты системы]]
+* [[Структура базы данных]]
