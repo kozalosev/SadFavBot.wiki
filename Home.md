@@ -3,18 +3,19 @@
 
 Contents:
 * [[Glossary]]
-* [[Settings]]
 * [[Architecture]]
 * [[External components]]
 * [[Database model]]
-
+* [[Run and configuration]]
+* [[User settings]]
 
 Документация на [@SadFavBot](https://t.me/SadFavBot)
 ==========================
 
 Содержание:
 * [[Глоссарий]]
-* [[Настройки]]
 * [[Архитектура]]
 * [[Внешние компоненты системы]]
 * [[Структура базы данных]]
+* [[Запуск и конфигурация]]
+* [[Пользовательские настройки]]
