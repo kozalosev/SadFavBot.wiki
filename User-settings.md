@@ -1,5 +1,5 @@
-Settings
-========
+Settings available to users
+===========================
 There are some options available for the user to change.
 
 ### Language
