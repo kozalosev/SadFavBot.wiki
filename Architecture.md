@@ -39,3 +39,23 @@ The descriptor is a description of form fields that is not stored in Redis but m
 The descriptor also contains a link to a function - the final action that will be executed when all required fields are filled. The function must match the signature of the [FormAction](https://github.com/kozalosev/SadFavBot/blob/42a0ec711d436b5e06396d81c8a09714a2ba3cd3/wizard/types.go#L8) type. Throughout the code, such functions are usually named according to the scheme `<handler/form name without suffix>Action`, which can cause confusion: `searchModeAction` is not a search function at all. 🙂
 
 At application startup, descriptors of all implementations of *WizardMessageHandler* are [registered](https://github.com/kozalosev/SadFavBot/blob/42a0ec711d436b5e06396d81c8a09714a2ba3cd3/main.go#L59-L61) because otherwise they would only be taken into consideration when the corresponding command is first executed. However, in this case, when the bot was restarted, the user may encounter a state where he/she continues to fill out the form, but its description is no longer available in memory! For this situation, the text message under the `wizard.errors.state.missing` key is provided, which, however, should never be displayed in the current implementation.
+
+Localization
+------------
+A simple approach is used for localization. The [go-l10n](https://github.com/loctools/go-l10n) library provides a simple two-level KV-storage: first, you get a map by language code, from which you get the required text using the key. What you need to do for localization is to initialize the map in a regular [Go file](https://github.com/kozalosev/SadFavBot/blob/main/strings.go).
+
+The user's language is determined from the *Users* table in the database - the *"language"* parameter, which is set either when the bot is started, if the user clicks on a language button (which, however, can be ignored), or using the `/language` command. However, if it was not set, then the language of the user's system obtained from Telegram is taken.
+
+Base API
+--------
+This is a more specific and boring part, but let me explain a little about the features of the base module types.
+
+### BotAPI
+There is a small wrapper over the library struct that is primarily needed for testing (DummyMode disables sending of real requests), but also provides more convenient functions `Reply*()`.
+
+### RequestEnv
+A more interesting struct is a container containing information about the environment, which is passed through the entire request. It has references to *BotAPI*, a connection to the database, a *context* object of the application, settings, and a map of strings in the user's language already defined.
+
+Context and graceful shutdown
+-----------------------------
+The application supports graceful shutdown, accepts and responds to signals of termination. A common application context is passed almost everywhere so the parts of the system can react appropriately to the signal. However, there is a "special behavior" in development/debug mode: the reaction of the library used to interact with the Telegram API on `stopReceiveUpdates()` is pretty [weird](https://github.com/go-telegram-bot-api/telegram-bot-api/issues/207). As a result, exiting the loop is delayed in the timeout of the request. However, for development, you may kill the application with SIGKILL. This is OK. The production environment on the server works on WebHooks. So, this is not a problem either.
