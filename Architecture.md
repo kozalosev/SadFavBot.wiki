@@ -46,6 +46,12 @@ A simple approach is used for localization. The [go-l10n](https://github.com/loc
 
 The user's language is determined from the *Users* table in the database - the *"language"* parameter, which is set either when the bot is started, if the user clicks on a language button (which, however, can be ignored), or using the `/language` command. However, if it was not set, then the language of the user's system obtained from Telegram is taken.
 
+Repositories
+------------
+_(abstraction layer over the database connection)_
+
+The package *repo* consists of simple services providing facilities to manipulate data in the database.
+
 Base API
 --------
 This is a more specific and boring part, but let me explain a little about the features of the base module types.
@@ -54,7 +60,10 @@ This is a more specific and boring part, but let me explain a little about the f
 There is a small wrapper over the library struct that is primarily needed for testing (DummyMode disables sending of real requests), but also provides more convenient functions `Reply*()`.
 
 ### RequestEnv
-A more interesting struct is a container containing information about the environment, which is passed through the entire request. It has references to *BotAPI*, a connection to the database, a *context* object of the application, settings, and a map of strings in the user's language already defined.
+A more interesting struct is a container containing information about the environment, which is passed through the entire request. It has references to user settings and a map of strings in the user's language that has been already determined at this point.
+
+### ApplicationEnv
+Another container that has references to global scoped resources like the *BotAPI*, a connection to the database, the *context* object of the application.
 
 Context and graceful shutdown
 -----------------------------
