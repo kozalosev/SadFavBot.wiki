@@ -50,7 +50,7 @@ Repositories
 ------------
 _(abstraction layer over the database connection)_
 
-The package *repo* consists of simple services providing facilities to manipulate data in the database.
+The package [repo](https://github.com/kozalosev/SadFavBot/tree/main/db/repo) consists of simple services providing facilities to manipulate data in the database.
 
 Base API
 --------
