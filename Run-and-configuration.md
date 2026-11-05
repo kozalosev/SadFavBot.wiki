@@ -42,6 +42,10 @@ Or the command variant with services specified explicitly:
 docker-compose -f docker-compose.yaml -f docker-compose.override.yaml up -d postgres redis
 ```
 
+### Text recognition
+
+OCR (the `/ocr_stickerpack` command) needs Tesseract and the `tesseract` build tag: the Docker image has both, while the local build needs some setup described on the [[Text recognition]] page.
+
 ### Tests
 
 This part is simple. Execute: `go test -v ./...`.
